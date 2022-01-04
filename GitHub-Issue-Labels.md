@@ -11,7 +11,7 @@ When you create an issue, assign one of these labels to it, according to what be
 * **Refactor** Changing how the code works without changing what it does. Includes reorganizing, internal name changes, etc.
 * **Documentation** A change pertaining solely to documentation or sample code.
 * **Build** Something to do with how we build the software, scripts, etc. Note that this may be a bug fix, enhancement or even a new feature of the build scripts. However, we use **Build** because that's how we want these changes to be listed in the release.
-* **Question** Just a question. Generally closed when answered. May be changed to something actionable in some cases.
+* **Question** Just a question. Generally closed when answered. May be changed to something actionable in some cases. Most questions come from users but we can also use this label for questions one of us is asking the other devs.
 * **Idea** Just an idea we are considering. We either close these without action or change to a feature or enhancement.
 
 ### Priority
