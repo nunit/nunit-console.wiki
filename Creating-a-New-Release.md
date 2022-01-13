@@ -35,13 +35,13 @@ Additional labels such as those for priority are ignored in creating the release
 
 Once the milestone is set up as you want it, change into the root directory of the project on your development machine. Issue the command `build --target=CreateDraftRelease` (Windows) or `./build.sh --target=CreateDraftRelease` (Linux). A draft release will be created on GitHub. You should examine the draft in the browser to check that it looks correct. You may modify the milestone and re-run the command as many times as needed.
 
+> __Note:__ In order to successfully run `CreateDraftRelease`, you must have the GITHUB_ACCESS_TOKEN environment variable set to the value of your own GitHub access token.
+
 ## Releasing to Production
 
-> __Note:__ Before releasing to production, you should check that no additional work has been merged to master. If it has, you may need to modify the milestone and/or re-create the draft release.
+Before releasing to production, you should check that no additional work has been merged to master. If it has, you may need to modify the milestone and/or re-create the draft release.
 
-In your browser, navigate to the draft release on GitHub and click Publish. This tags the release on `master` and triggers a final production build. 
-
-The production build uploads all packages to NuGet and Chocolatey and adds them as assets on the GitHub release. The milestone is closed and all the issues have comments added indicating the release in which they were resolved.
+To do the release, use your browser to navigate to the draft release on GitHub and click Publish. This tags the release on `master` and triggers a final production build. That build creates and uploads all packages to both NuGet and Chocolatey and adds them as assets on the GitHub release. The milestone is closed and comments are added to all the closed issues, indicating the release in which they were resolved.
 
 At this point, you should manually update the Release Notes on the website and notify users of the new release. (These steps may be automated in the future.)
 
