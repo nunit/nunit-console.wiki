@@ -16,7 +16,8 @@ Our current practice is to name the milestone according to the release version..
 
 ### Steps to Take
 
-1. Make sure the milestone exists.
+1. Make sure that a milestone exists with the correct name.
+> __Note:__ This will always be a version number with __three__ components, like `3.14.0`, optionally followed by a hyphen and pre-release label, like `3.15.0-beta1`.
 2. Edit the descriptive text of the milestone, which is used in generating the release notes.
 > __Note:__ Currently, it's necessary to add a blank line before the descriptive text, due to a bug in GitReleaseManager
 2. Examine all closed issues and PRs since the last release. Decide which items should be in the milestone and add them if necessary.
