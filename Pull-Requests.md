@@ -4,7 +4,7 @@ We use GitHub Pull Requests to merge completed work into main, rather than pushi
 
 #### Team Members
 
-All Engine Team Members have commit authority to the repository. As committers, they are responsible for deciding whether a code review is needed and - if so - requesting one on the PR. If a review is wanted from a specific team member, that member should be named as a reviewer. Otherwise, select the engine team itself as the reviewer.
+All Engine Team Members have commit authority to the repository. As trusted committers, they are able to decide whether a code review is needed and on a particular PR and to request one if it is. If a review is wanted from a specific team member, that member should be named as a reviewer. Otherwise, select the engine team itself as the reviewer and any of us can review.
 
 Whether to request a review or not is a judgement call on the part of the team member creating the PR. Here are some factors, which may be considered in making the decision. Others may occur to you!
 
@@ -14,9 +14,8 @@ Whether to request a review or not is a judgement call on the part of the team m
 * Is the PR large or small?
 * Are the code changes simple or complicated?
 * Are there areas of uncertainty you want to have looked at?
-* Are other team members available to review?
-* Is the change urgent?
-* Is the change blocking other changes?
+* Is the change urgent? Is it blocking other changes?
+* Are other team members available to do the review.
 
 #### Other Contributors
 
