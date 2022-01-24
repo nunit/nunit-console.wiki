@@ -30,6 +30,7 @@ Version 4.0 will be our next major release with significant breaking changes. We
 ##### New Features
 
 * Make all agents pluggable extensions, bundling a subset of them for each release.
+* Create a pluggable agent for running in-process.
 * Remove all Services from nunit.engine.core, confining them to nunit.engine.
 * Create a separate nunit.extensibility assembly to function as the basis of the ExtensionService.
 * Use nunit.extensibility within agents in order to locating framework drivers.
