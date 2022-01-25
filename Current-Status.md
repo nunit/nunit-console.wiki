@@ -17,5 +17,7 @@
    * Two remaining: ExtensionService, DriverService
 
 2. Net 6.0 Agent
+   * Convert CI to use VS2022
+   * Review dependencies. Update NSubstitute, possibly others
 
 
