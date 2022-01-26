@@ -4,19 +4,21 @@
 
 #### General Priorities
 
-1. All team members are pretty busy right now, so we are trying to use everyone's time wisely and find more volunteers if possible. Suggestions are welcome!
+1. Working as effectively and efficiently as possible given that all team members are pretty busy right now. We will try to use everyone's time wisely by focusing on one major feature at a time and releasing it.
 
-2. Cleaning up our code base and continuing to improve build automation.
+2. Finding more volunteers to work on the project. Everone: please suggest folks you may know, especially those working in areas we don't already cover well.
 
-3. Deciding which features to deliver for the final releases of the 3.x series, completing them and then switching to 4.0 development.
+3. Cleaning up our code base so it's easier to work with.
+
+4. Delivering the final features for the 3.x series and then switching to 4.0 development.
 
 #### Work in Progress
 
-1. Removing Services from Engine Core
+1. Removing Services from Engine Core and reducing its size
    * Two removed: DomainManager, InProcessTestRunnerFactory
    * Two remaining: ExtensionService, DriverService
 
-2. Net 6.0 Agent
+2. Creating a Net 6.0 Agent
    * Convert CI to use VS2022
    * Review dependencies. Update NSubstitute, possibly others
 
