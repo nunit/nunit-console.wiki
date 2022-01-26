@@ -6,7 +6,8 @@
 
 1. Working as effectively and efficiently as possible given that all team members are pretty busy right now. We will try to use everyone's time wisely by focusing on one major feature at a time and releasing it.
 
-2. Finding more volunteers to work on the project. Everone: please suggest folks you may know, especially those working in areas we don't already cover well.
+2. Finding more volunteers to work on the project.
+   > __All:__ please suggest folks you may know, especially those working in areas we don't already cover well.
 
 3. Cleaning up our code base so it's easier to work with.
 
