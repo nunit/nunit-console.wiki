@@ -8,27 +8,32 @@ Version 3 is our current stable release series, with 3.14.0 being the latest rel
 
 #### 3.15.0
 
+This release will be our final _planned_ release in the 3.x series. (If serious bugs arise, we'll do an update.) Consequently, I'd like to clean up as much as possible and there will be at least one beta before it is final. The release will include two significant new features:
+
 * Add a .NET 6.0 Agent
 * NETCORE runner will target .NET 6.0
 
 ### Version 4 Series
 
-Version 4.0 will be our next major release with significant breaking changes. We plan to introduce the breaking changes first, particularly those changes that reduce the code base.
+Version 4.0 will be our next major release with significant breaking changes. In addition to our normal `-dev` releases, there will be a number of `-alpha` and `-beta` releases. In order to simplify development, breaking changes will be done first, reducing functionality for a subset of users. For example, early releases may not support any sort of in-process execution. Of course, such changes will be called out in the release notes.
 
-#### 4.0.0 (including multiple alpha releases and at least one beta expected)
+#### 4.0.0
 
 ##### Breaking Changes
 
-* Changes to the Engine API
+* Changes to the Engine API (to be defined)
 * Stop bundling V2 Frameweork Driver, V2 Result Writer and Teamcity extensions.
-* Remove support for certain runner options: --domain, --process, --inprocess.
+* Remove support for certain runner options: `--domain`, `--process`, `--inprocess`.
 
-##### New Features
+##### New Features Which Mitigate Breaking Changes
 
 * Make all agents pluggable extensions, bundling a subset of them for each release.
 * Create a pluggable agent for running in-process.
 * Remove all Services from nunit.engine.core, confining them to nunit.engine.
 * Create a separate nunit.extensibility assembly to function as the basis of the ExtensionService.
-* Use nunit.extensibility within agents in order to locating framework drivers.
+* Use nunit.extensibility within agents in order to locate framework drivers.
 * Use nunit.extensibility in the runner to load the engine dynamically in the same way extensions are now loaded.
+
+##### Other New Features
+
 * Create user interface to install/remove extensions. (Issue #7)
