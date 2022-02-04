@@ -17,7 +17,7 @@
 
 1. Removing Services from Engine Core and reducing its size
    * Two removed: DomainManager, InProcessTestRunnerFactory
-   * Two remaining: ExtensionService, DriverService
+   * Two remaining: ExtensionService, DriverService (Postponed to 4.0)
 
 2. Use Net 6.0 for the NetCore console runner
 
