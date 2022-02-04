@@ -9,11 +9,7 @@ Version 3 is our current stable release series, with 3.14.0 being the latest rel
 #### 3.15.0
 
 * Add a .NET 6.0 Agent
-
-#### 3.16.0
-
 * NETCORE runner will target .NET 6.0
-* (Possible) NETCORE runner will be a separate project from nunit3-console
 
 ### Version 4 Series
 
