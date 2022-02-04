@@ -15,11 +15,9 @@
 
 #### Work in Progress
 
-1. Removing Services from Engine Core and reducing its size
-   * Two removed: DomainManager, InProcessTestRunnerFactory
-   * Two remaining: ExtensionService, DriverService (Postponed to 4.0)
+1. Use Net 6.0 for the NetCore console runner (Waiting for review)
 
-2. Use Net 6.0 for the NetCore console runner
+2. Testing whether we need so many different builds of `nunit.engine.core` or if the `netstandard2.0` build is sufficient.
 
 3. Release version 3.15.0
 
