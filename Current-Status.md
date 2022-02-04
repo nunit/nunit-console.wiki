@@ -19,8 +19,7 @@
    * Two removed: DomainManager, InProcessTestRunnerFactory
    * Two remaining: ExtensionService, DriverService
 
-2. Creating a Net 6.0 Agent
-   * Convert CI to use VS2022
-   * Review dependencies. Update NSubstitute, possibly others
+2. Use Net 6.0 for the NetCore console runner
 
+3. Release version 3.15.0
 
