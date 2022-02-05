@@ -24,6 +24,7 @@ Version 4.0 will be our next major release with significant breaking changes. In
 * Changes to the Engine API (to be defined)
 * Stop bundling V2 Frameweork Driver, V2 Result Writer and Teamcity extensions.
 * Remove support for certain runner options: `--domain`, `--process`, `--inprocess`.
+* Release NETCORE runner, our dotnet tool, under a new name to differentiate from nunit3-console
 
 ##### New Features Which Mitigate Breaking Changes
 
@@ -37,3 +38,7 @@ Version 4.0 will be our next major release with significant breaking changes. In
 ##### Other New Features
 
 * Create user interface to install/remove extensions. (Issue #7)
+
+#### 4.x Changes beyond 4.0
+
+* Create a net6.0-based port of the console runner
