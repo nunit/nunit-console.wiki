@@ -15,9 +15,7 @@
 
 #### Work in Progress
 
-1. Use Net 6.0 for the NetCore console runner (Waiting for review)
+1. Use Net 6.0 for the NetCore console runner (Waiting for PR review)
 
-2. Testing whether we need so many different builds of `nunit.engine.core` or if the `netstandard2.0` build is sufficient.
-
-3. Release version 3.15.0
+2. Will release version 3.15.0-beta once the PR is merged
 
