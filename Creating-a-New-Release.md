@@ -34,7 +34,16 @@ Additional labels such as those for priority are ignored in creating the release
 
 ## Creating the Draft Release
 
-Once the milestone is set up as you want it, change into the root directory of the project on your development machine. Issue the command `build --target=CreateDraftRelease` (Windows) or `./build.sh --target=CreateDraftRelease` (Linux). A draft release will be created on GitHub. You should examine the draft in the browser to check that it looks correct. You may modify the milestone and re-run the command as many times as needed.
+Once the milestone is set up as you want it, change into the root directory of the project on your development machine. Issue one of the following commands:
+
+```
+build --target=CreateDraftRelease --productVersion=VERSION` (Windows)
+./build.sh --target=CreateDraftRelease --productVersion=VERSION` (Linux).
+```
+
+where VERSION is the release version as well as the name of the milestone.
+
+A draft release will be created on GitHub. You should examine the draft in the browser to check that it looks correct. You may modify the milestone and re-run the command as many times as needed.
 
 > __Note:__ In order to successfully run `CreateDraftRelease`, you must have the GITHUB_ACCESS_TOKEN environment variable set to the value of your own GitHub access token.
 
