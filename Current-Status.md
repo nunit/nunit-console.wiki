@@ -1,4 +1,4 @@
-**Latest Release:** [3.14.0](https://github.com/nunit/nunit-console/releases/tag/3.14.0) - 15 January, 2022
+**Latest Release:** [3.15.0-beta1](https://github.com/nunit/nunit-console/releases/tag/3.15.0-beta1) - 6 February, 2022
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 **Next Planned Release:** [3.15.0](https://github.com/nunit/nunit-console/milestone/20) - No date set
 
