@@ -65,4 +65,3 @@ In order to facilitate recovery, you may run some of the release targets targets
 * PublishToChocolatey
 * CreateDraftRelease
 * CreateProductionRelease
-* PublishToMyGet
