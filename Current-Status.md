@@ -15,7 +15,7 @@
 
 #### Work in Progress
 
-1. Use Net 6.0 for the NetCore console runner (Waiting for PR review)
+1. Waiting a few days for feedback from the beta before releasing final 3.15.0
 
-2. Will release version 3.15.0-beta once the PR is merged
+2. Beginning work on breaking changes for 4.0
 
