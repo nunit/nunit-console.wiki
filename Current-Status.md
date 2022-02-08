@@ -17,5 +17,5 @@
 
 1. Waiting a few days for feedback from the beta before releasing final 3.15.0
 
-2. Beginning work on breaking changes for 4.0 to be merged after the 3.15 release
+2. Beginning work on changes for 4.0, beginning with those already present in the `dev-4.0` branch. The `main` and `dev-4.0` branches have deviated enough that directly merging will probably take more work than simply recreating the changes. Once this is done, the `dev-4.0` branch will be removed. See [issue 1102](https://github.com/nunit/nunit-console/issues/1102).
 
