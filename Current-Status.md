@@ -17,5 +17,5 @@
 
 1. Waiting a few days for feedback from the beta before releasing final 3.15.0
 
-2. Beginning work on breaking changes for 4.0
+2. Beginning work on breaking changes for 4.0 to be merged after the 3.15 release
 
