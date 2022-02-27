@@ -1,5 +1,9 @@
 This page lists the major breaking changes for the 4.0 release. Those marked __DONE__ are already incorporated in the 4.0 code.
 
+### Change Runner Executable Name
+
+The runner will be called `nunit-console.exe`, replacing `nunit3-console.exe`. See [issue 1149](/nunit/nunit-console/issues/1149).
+
 ### Remove RecentFilesService - DONE
 
 This is not used by the runner and is outside the scope of what a test runner needs to do. See [issue 874](/nunit/nunit-console/issues/874).
