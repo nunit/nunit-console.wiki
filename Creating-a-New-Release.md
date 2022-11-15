@@ -47,6 +47,8 @@ A draft release will be created on GitHub. You should examine the draft in the b
 
 > __Note:__ In order to successfully run `CreateDraftRelease`, you must have the GITHUB_ACCESS_TOKEN environment variable set to the value of your own GitHub access token.
 
+> __Note:__ If you are creating a version 3.x release, be sure to change the branch on which the release will occur from `master` to `version3`.
+
 ## Releasing to Production
 
 Before releasing to production, you should check that no additional work has been merged to master. If it has, you may need to modify the milestone and/or re-create the draft release.
