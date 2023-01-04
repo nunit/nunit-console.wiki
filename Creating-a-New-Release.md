@@ -59,7 +59,7 @@ At this point, you should manually update the Release Notes on the website and n
 
 ### Recovery from Errors
 
-Errors can arise when releasing to production. For example, API keys may have expired or communication problems may occur. The publication of packages is set up so that it continues after any error, uploading what it can. For example, publishing to NuGet may succeed while all Chocolatey uploads fail. It's even possible for some uploads to a particular service fail, while others succeed.
+Errors can arise when releasing to production. The most common causes are communication failures and expiration of API keys. The publication of packages is set up so that it continues after any error, uploading what it can. For example, publishing to NuGet may succeed while all Chocolatey uploads fail. It's even possible for some uploads to a particular service fail, while others succeed.
 
 In order to facilitate recovery, you may run some of the release targets targets directly on your local machine, provided you have the access keys. Before running anything, you should switch to your local copy of `master`, pull the latest changes and run `build --target=Package`. Once that's done, you may run any of the following targets.
 * PublishToMyGet
@@ -67,3 +67,5 @@ In order to facilitate recovery, you may run some of the release targets targets
 * PublishToChocolatey
 * CreateDraftRelease
 * CreateProductionRelease
+
+See [[Error Recovery Example]] for an illustrative example of how this is done.
