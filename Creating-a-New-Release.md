@@ -2,7 +2,7 @@
 
 This page describes how we create a release, starting at the point where all issues to be included in the release, have been closed and the code merged to `master`. The current code in `master` serves as the basis for the release.
 
-Creating a release includes publishing all our packages and creating release notes so that users can see what is included in each release. Three are three separate stages to the process we follow...
+Creating a release includes publishing all our packages and creating release notes so that users can see what is included in each release. There are three separate stages to the process we follow...
 
 * [Preparing the Release Milestone](.#preparing-the-release-milestone)
 * [Creating the Draft Release](.#creating-the-draft-release)
@@ -10,7 +10,7 @@ Creating a release includes publishing all our packages and creating release not
 
 ## Preparing the Release Milestone
 
-Each of our releases is based on a milestone named for the release version. For example, milestone `3.14.0` would be used to produce a release of version `3.14.0` of the console runner and engine. Some issues will have been assigned a milestone upon creation, while others will only get one after the work is complete. In order to begin the release process, we must make sure that the milestone exists and contains the issues we want to see in the release notes.
+Each of our releases is based on a milestone named for the release version. For example, milestone `3.14.0` would be used to produce a release of version `3.14.0` of the console runner and engine. Some issues will have been assigned a milestone upon creation, while others will only get one after the work is complete. To begin the release process, we must make sure that the milestone exists and contains the issues we want to see in the release notes.
 
 Our current practice is to name the milestone according to the release version... `3.14.0`, `3.15.0-beta1`, etc. In order to begin the release process, the milestone must exist and contain all the completed work items we want to include in the release notes.
 
@@ -61,11 +61,18 @@ At this point, you should manually update the Release Notes on the website and n
 
 Errors can arise when releasing to production. The most common causes are communication failures and expiration of API keys. The publication of packages is set up so that it continues after any error, uploading what it can. For example, publishing to NuGet may succeed while all Chocolatey uploads fail. It's even possible for some uploads to a particular service fail, while others succeed.
 
-In order to facilitate recovery, you may run some of the release targets targets directly on your local machine, provided you have the access keys. Before running anything, you should switch to your local copy of `master`, pull the latest changes and run `build --target=Package`. Once that's done, you may run any of the following targets.
+You can see if a release has failed by looking at the assets.  If you have only source files there, then the packages have not been uploaded.
+
+In order to facilitate recovery, you may run some of the release targets directly on your local machine, provided you have the access keys. Before running anything, you should switch to your local copy of `master`, pull the latest changes and run `build --target=Package`. Once that's done, you may run any of the following targets.
 * PublishToMyGet
 * PublishToNuGet
 * PublishToChocolatey
 * CreateDraftRelease
 * CreateProductionRelease
+
+Note:  If you release from another branch than master, tag the branch you're in with the release number you want (e.g.3.15.5) and run `build --target=Package` again.  
+Then run CreateProductionRelease, this will add the missing packages to the release.
+And then run PublishToNuGet.  
+
 
 See [[Error Recovery Example]] for an illustrative example of how this is done.
