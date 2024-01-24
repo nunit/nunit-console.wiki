@@ -74,5 +74,7 @@ Note:  If you release from another branch than master, tag the branch you're in 
 Then run CreateProductionRelease, this will add the missing packages to the release.
 And then run PublishToNuGet.  
 
+Note 2: To publish to Chocolatey, you need to be a [manager of the packages](https://community.chocolatey.org/account/Packages), and you need to set the CHOCO_API_KEY to the value you have generated on the Chocolatey site which you find under your [Account](https://community.chocolatey.org/account).
+
 
 See [[Error Recovery Example]] for an illustrative example of how this is done.
