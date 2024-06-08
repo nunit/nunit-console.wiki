@@ -1,6 +1,10 @@
-**Latest Release:** [3.15.0-beta1](https://github.com/nunit/nunit-console/releases/tag/3.15.0-beta1) - 6 February, 2022
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-**Next Planned Release:** [3.15.0](https://github.com/nunit/nunit-console/milestone/20) - No date set
+| Packages | Latest<br>Release | Next<br>Release | Latest 3.X<br>Dev Build | Latest 4.0<br>Dev Build |
+| -------- | :------------: | :--------------: | :----------: | :------------------: |
+| Console and Engine (1)    | 3.17.0 | 3.18.0 | 3.17.1-dev00034 | 4.0.0-dev00007 |
+| NUnitProjectLoader (2)    | 3.7.1  | 3.7.2  | 3.7.2-dev00008  | 4.0.0-dev00016 |
+
+1. `NUnit.Console`, `NUnit.ConsoleRunner`, `NUnit.ConsoleRunner.NetCore`, `NUnit.Engine` and `NUnit.Engine.Api`
+2. `NUnit.Extension.NUnitProjectLoader` and `nunit-exension-nunit-project-loader`
 
 #### General Priorities
 
