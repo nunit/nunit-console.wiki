@@ -1,7 +1,7 @@
 | Packages                      | Latest<br>Release | Next<br>Release | Latest 3.X<br>Dev Build | Latest 4.0<br>Dev Build |
 | ----------------------------- | :---------------: | :-------------: | :---------------------: | :---------------------: |
 | Console and Engine (1)        | 3.17.0            | 3.18.0          | 3.17.1-dev00034         | 4.0.0-dev00007          |
-| NUnit Project Loader (2)      | 3.7.1             | 3.7.2           | 3.7.2-dev00008          | 4.0.0-dev00016          |
+| NUnit Project Loader (2)      | 3.7.1             | 3.8.0           | 3.7.2-dev00012          | 4.0.0-dev00016          |
 | VS Project Loader (3)         | 3.9.0             | 3.9.1           | _none_                  | _none_                  |
 | NUnit V2 Result Writer (4)    | 3.7.0             | 3.7.1           | 3.7.1-dev00000          | _none_                  |
 | NUnit V2 Framework Driver (5) | 3.9.0             | 3.9.1           | _none_                  | _none_                  |
@@ -14,7 +14,7 @@
 5. `NUnit.Extension.NUnitV2Driver`, `nunit-extension-nunit-v2-driver (choco)`
 6. `NUnit.Extension.TeamCityEventListener`, maintained by TeamCity, distributed with NUnit
 
-#### General Priorities
+### General Priorities
 
 1. Working as effectively and efficiently as possible given that there is currently no team responsible for this area. Charlie is working as a collaborator to clean up a few issues, focusing on one thing at a time.
 
@@ -25,7 +25,13 @@
 
 4. Delivering the final features for the 3.x series and then switching to 4.0 development.
 
-#### Work in Progress
+### Console and Engine
 
 1. We have gone back to using `main` for 3.X and a new `version4` branch for work toward 4.0. Currently, 3.X is the priority.
+
+### NUnit Project Loader
+
+1. We now have `main` and `version4` branches. Focusing on `main`.
+
+2. Release 3.8.0 will introduce either a .NET Core or .NET Standard build for use with the NetCore runner. This will be the first of our extensions to support that runner.
 
