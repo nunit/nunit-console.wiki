@@ -1,0 +1,1 @@
+Agents, of course, have references to the engine. The Engine doesn't reference agents, but it depends on them in other ways that create a kind of circularity in practice.
