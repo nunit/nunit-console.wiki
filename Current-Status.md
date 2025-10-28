@@ -1,6 +1,6 @@
 | Packages                      | Latest<br>Release | Next<br>Release | Latest 3.X<br>Dev Build | Latest 4.0<br>Dev Build |
 | ----------------------------- | :---------------: | :-------------: | :---------------------: | :---------------------: |
-| Console and Engine (1)        | 3.18.1            | 3.19.0          | 3.18.1-dev0007         | 4.0.0-dev00164          |
+| Console and Engine (1)        | 3.20.2            | 3.20.3          | 3.18.1-dev0007         | 4.0.0-dev00164          |
 | NUnit Project Loader (2)      | 3.8.0             | 3.9.0           | 3.8.0-dev00019          | 4.0.0-dev00016          |
 | VS Project Loader (3)         | 3.9.0             | 3.9.1           | _none_                  | _none_                  |
 | NUnit V2 Result Writer (4)    | 3.7.0             | 3.7.1           | 3.7.1-dev00000          | _none_                  |
@@ -12,7 +12,7 @@
 3. `NUnit.Extension.VsProjectLoader`, `nunit-extension-vs-project-loader (choco)`
 4. `NUnit.Extension.NUnitV2ResultWriter`, `nunit-extension-nunit-v2-result-writer (choco)`
 5. `NUnit.Extension.NUnitV2Driver`, `nunit-extension-nunit-v2-driver (choco)`
-6. `NUnit.Extension.TeamCityEventListener`, maintained by TeamCity, distributed with NUnit
+6. `NUnit.Extension.TeamCityEventListener`, maintained by TeamCity, distributed with NUnit 3
 
 ### General Priorities
 
