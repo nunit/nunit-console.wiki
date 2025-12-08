@@ -2,6 +2,8 @@
 
 This page describes how we create a release, starting at the point where all issues to be included in the release, have been closed and the code merged to `master`. The current code in `master` serves as the basis for the release.
 
+As used here, a "production release" can be a final, beta or rc release. Alpha releases are excluded since they are only published to myget.org and are created every time we merge changes. Agents bundled with a production release must also be production releases. So, for example, a beta release must not bundle any alpha-level agents, since the alphas are are not retained permanently on myget.org.
+
 Creating a release includes publishing all our packages and creating release notes so that users can see what is included in each release. There are three separate stages to the process we follow...
 
 * [Preparing the Release Milestone](.#preparing-the-release-milestone)
@@ -17,12 +19,13 @@ Our current practice is to name the milestone according to the release version..
 ### Steps to Take
 
 1. Make sure that a milestone exists with the correct name.
+2. Ensure that the bundled agents are all final, rc or beta releases.
 > __Note:__ This will always be a version number with __three__ components, like `3.14.0`, optionally followed by a hyphen and pre-release label, like `3.15.0-beta1`.
-2. Edit the descriptive text of the milestone, which is used in generating the release notes.
+3. Edit the descriptive text of the milestone, which is used in generating the release notes.
 > __Note:__ Currently, it's necessary to add a blank line before the descriptive text, due to a bug in GitReleaseManager
-2. Examine all closed issues and PRs since the last release. Decide which items should be in the milestone and add them if necessary.
-3. Review the labels on all closed issues. (See the following section)
-4. Remove any remaining open issues the milestone. If you know the milestone where they belong, assign them to that milestone. Otherwise, leave them without an assigned milestone.
+4. Examine all closed issues and PRs since the last release. Decide which items should be in the milestone and add them if necessary.
+5. Review the labels on all closed issues. (See the following section)
+6. Remove any remaining open issues the milestone. If you know the milestone where they belong, assign them to that milestone. Otherwise, leave them without an assigned milestone.
 
 ### Required Labels
 
