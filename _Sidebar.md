@@ -17,3 +17,4 @@
  * **[[GitHub Milestones]]**
  * **[[GitHub Issue Labels]]**
  * **[[Creating a New Release]]**
+ * **[[Creating a Version 3 Release]]**
